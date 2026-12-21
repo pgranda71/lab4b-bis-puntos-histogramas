@@ -1,6 +1,12 @@
 # Informe — Puntos e histogramas: el piloto Express (Práctica 4b-bis)
 
 **Para:** Gerencia de RetailAndina S.A. · **De:** Equipo de Business Intelligence · **Fecha:** 15/12/2026
+**Estudiante:** Paula Camila Granda Betancourt  
+**Docente:** Christian Suárez  
+**Asignatura:** Estadística y Programación para Ciencia de Datos I  
+**Período académico:** 2026-B  
+**Fecha:** 20/12/2026  
+**Repositorio:** https://github.com/pgranda71/lab4b-bis-puntos-histogramas
 
 ## Resumen ejecutivo
 
@@ -96,15 +102,4 @@ El período comienza el 24 de octubre y termina el 22 de noviembre de 2026, por 
 
 Las ventas se distribuyen con un centro alrededor de USD 1.732 y una cola alta considerable. Las ventas típicas son mayores los fines de semana, pero existe variabilidad y extremos que deben validarse antes de concluir sobre rentabilidad. Samborondón lidera, mientras El Batán concentra el mínimo de USD 320 y puede requerir revisión operativa. Para decidir una ampliación, gerencia debería verificar promociones, cierres y errores de registro y comparar la rentabilidad por tienda antes de escalar el formato.
 
-## Checklist antes de entregar
 
-- [x] Las verificaciones cierran en 120, 30 por tienda y 80/40 por tipo.
-- [x] La tabla resumen tiene n, media, mediana, desviación, mínimo y máximo.
-- [x] Los puntos muestran **una observación por día**, no promedios.
-- [x] El jitter es pequeño y no inventa categorías.
-- [x] Los tres histogramas usan los mismos límites.
-- [x] Los bins elegidos están justificados con los conteos.
-- [x] El histograma por tipo de día usa los mismos bins y escala en ambos paneles.
-- [x] Hay tres días atípicos con fecha y explicación plausible.
-- [x] Cada gráfico tiene interpretación con cifras.
-- [x] El código corre desde la raíz del repositorio y guarda los gráficos en `figuras/`.
