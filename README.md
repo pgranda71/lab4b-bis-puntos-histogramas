@@ -24,13 +24,13 @@ RetailAndina abrió un **piloto de cuatro tiendas de conveniencia** (RetailAndin
 - `README.md`: este documento, con el contexto y las tareas.
 - `informe.md`: el informe para gerencia (entregable; la plantilla indica qué secciones completar).
 - `data/ventas_express.csv`: 120 registros = 4 tiendas × 30 días (24/10/2026–22/11/2026); datos sintéticos del piloto, semilla 2026.
-- `scripts/practica_puntos_histogramas.py` y `.R`: archivos con pasos pendientes (**TODOs**) para que escribas el análisis.
+- `scripts/practica_puntos_histogramas.py` y `.R`: scripts completos del análisis en Python y R.
 - `EVALUACION.md`: la rúbrica con la que se evalúa la práctica.
 - `figuras/`: se crea al ejecutar los scripts y no se versiona.
 
 ## Cómo ejecutar
 
-Completa los TODOs de los scripts y ejecútalos desde la raíz del repositorio:
+Ejecuta los scripts desde la raíz del repositorio:
 
 ```bash
 python scripts/practica_puntos_histogramas.py
